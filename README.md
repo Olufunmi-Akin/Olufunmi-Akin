@@ -45,7 +45,7 @@ I'm passionate about delivering exceptional customer experiences and using data 
 
 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/oluwafunmilayo-akintimehin-7a170a43a)
 
-💞️ I'm always open to opportunities in Customer Success, Customer Experience, Data Analytics, and Business Intelligence.
+💞️ I'm always open to opportunities in Data Analytics, Customer Operation Analyst, and Business Intelligence.
 
 <!---
 Olufunmi-Akin/Olufunmi-Akin is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
