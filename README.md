@@ -1,10 +1,10 @@
-### Hi there! 👋 I’m Oluwafunmilayo Akintimehin
-### Customer Operations & Data Analytics Professional
+#### Hi there! 👋 I’m Oluwafunmilayo Akintimehin
+#### Customer Operations & Data Analytics Professional
 
 I'm a Statistics graduate and Customer Operations & Data Analytics Professional passionate about delivering exceptional customer experiences and using data to solve business problems. I bring over five years of experience in customer service and CRM, paired with hands-on expertise in data analytics, business intelligence, and reporting.
 Currently, I work at Sun King, where I support customers, collaborate with cross-functional teams, and leverage data to improve operational performance, collections efficiency, and customer satisfaction.
 
- ### 👩🏽‍💻 What I Do
+ #### 👩🏽‍💻 What I Do
  
 - *Build interactive dashboards and reusable Looks in Looker (LookML) and Power BI*
 - *Analyze business, sales, and customer retention data using SQL, Excel, and Google Sheets*
