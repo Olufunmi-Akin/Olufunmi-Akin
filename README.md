@@ -15,9 +15,8 @@ Currently, I work at Sun King, where I support customers, collaborate with cross
 
 - *BI & Visualization: Looker (LookML), Microsoft Power BI*
 - *Data Querying & Analysis: SQL, Microsoft Excel, Google Sheets, Statistical Analysis*
-- *Power BI*
 - *Customer Operations & CRM: Zendesk, CRM Systems, Customer Retention & Collections Analytics*
-- ** Tools & Workflow: Git & GitHub
+- * Tools & Workflow: Git & GitHub*
 
 ### 📂 Featured Projects
 - *Retail Sales Performance Analysis (F.M Stores) – End-to-end analysis using Excel, SQL, and Power BI to uncover revenue trends, top-performing products, and regional growth drivers.*
