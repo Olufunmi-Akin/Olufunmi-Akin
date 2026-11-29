@@ -1,5 +1,5 @@
 ### Hi there! 👋 I’m Oluwafunmilayo Akintimehin
-### Data Analyst & Customer Service Specialist
+### Data Analyst & Customer Engagement Specialist
 
 I'm a Statistics graduate, Customer Engagement Executive, and Data Analyst passionate about delivering exceptional customer experiences and using data to solve business problems. I bring over five years of experience in customer service and CRM, paired with hands-on expertise in data analytics, business intelligence, and reporting. 
 
