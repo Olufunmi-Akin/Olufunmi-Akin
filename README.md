@@ -10,7 +10,7 @@ Currently, I work at Sun King, where I support customers, collaborate with cross
 - *Analyze business, sales, and customer retention data using SQL, Excel, and Google Sheets*
 - *Deliver customer-focused solutions through CRM systems and Zendesk*
 - *Translate operational metrics into actionable insights for cross-functional stakeholders*
-- 
+
 ### 🛠️ Technical Skills
 
 - *BI & Visualization: Looker (LookML), Microsoft Power BI*
