@@ -1,8 +1,9 @@
 ### Hi there! 👋 I’m Oluwafunmilayo Akintimehin
 ### Data Analyst & Customer Service Specialist
 
-I'm a Statistics graduate and Customer Operations & Data Analytics Professional passionate about delivering exceptional customer experiences and using data to solve business problems. I bring over five years of experience in customer service and CRM, paired with hands-on expertise in data analytics, business intelligence, and reporting.
-Currently, I work at Sun King, where I support customers, collaborate with cross-functional teams, and leverage data to improve operational performance, collections efficiency, and customer satisfaction.
+I'm a Statistics graduate, Customer Engagement Executive, and Data Analyst passionate about delivering exceptional customer experiences and using data to solve business problems. I bring over five years of experience in customer service and CRM, paired with hands-on expertise in data analytics, business intelligence, and reporting. 
+
+Currently, I work at Sun King as a Customer Engagement Executive, where I also completed an internal Data Analytics Internship—supporting customers, collaborating with cross-functional teams, and leveraging data to improve operational performance, collections efficiency, and customer satisfaction. 
 
  ### 👩🏽‍💻 What I Do
  
@@ -19,6 +20,8 @@ Currently, I work at Sun King, where I support customers, collaborate with cross
 - *Tools & Workflow: Git & GitHub*
 
 ### 📂 Featured Projects
+
+**End-to-End SQL, Power BI & Excel Portfolio**
 - *Retail Sales Performance Analysis (F.M Stores) – End-to-end analysis using Excel, SQL, and Power BI to uncover revenue trends, top-performing products, and regional growth drivers.*
 - *Customer Segmentation & Subscription Analysis (F.M Services) – Cohort, churn, and subscription duration analysis across regions and tiers using Excel, SQL, and Power BI.*
 - *Employee Attrition Analysis – Power BI HR analytics dashboard identifying turnover drivers across departments, education fields, and demographics.*
